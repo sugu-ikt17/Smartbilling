@@ -1,0 +1,6 @@
+.next/types/app/api/auth/[...nextauth]/route.ts(26,4): error TS2344: Type 'typeof import("C:/Users/sugantharajan/OneDrive/Desktop/billing/src/app/api/auth/[...nextauth]/route")' does not satisfy the constraint '{ GET?: Function; HEAD?: Function; OPTIONS?: Function; POST?: Function; PUT?: Function; DELETE?: Function; PATCH?: Function; ... 8 more ...; maxDuration?: number; }'.
+  Types of property 'GET' are incompatible.
+    Type 'AppRouteHandlers' is missing the following properties from type 'Function': apply, call, bind, prototype, and 6 more.
+src/app/api/v1/invoices/[id]/pdf/route.ts(68,27): error TS2345: Argument of type 'Uint8Array<ArrayBufferLike>' is not assignable to parameter of type 'BodyInit'.
+  Type 'Uint8Array<ArrayBufferLike>' is missing the following properties from type 'URLSearchParams': size, append, delete, get, and 2 more.
+src/lib/rbac.ts(1,15): error TS2305: Module '"@prisma/client"' has no exported member 'Role'.

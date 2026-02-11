@@ -1,0 +1,53 @@
+.next/types/app/api/auth/[...nextauth]/route.ts(26,4): error TS2344: Type 'typeof import("C:/Users/sugantharajan/OneDrive/Desktop/billing/src/app/api/auth/[...nextauth]/route")' does not satisfy the constraint '{ GET?: Function | undefined; HEAD?: Function | undefined; OPTIONS?: Function | undefined; POST?: Function | undefined; PUT?: Function | undefined; ... 10 more ...; maxDuration?: number | undefined; }'.
+  Types of property 'GET' are incompatible.
+    Type 'AppRouteHandlers' is missing the following properties from type 'Function': apply, call, bind, prototype, and 6 more.
+src/app/(app)/dashboard/page.tsx(113,28): error TS7006: Parameter 'inv' implicitly has an 'any' type.
+src/app/(app)/expenses/page.tsx(165,30): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/app/(app)/gst/page.tsx(125,28): error TS7006: Parameter 'inv' implicitly has an 'any' type.
+src/app/(app)/invoices/[id]/page.tsx(61,37): error TS7006: Parameter 'it' implicitly has an 'any' type.
+src/app/(app)/invoices/page.tsx(131,30): error TS7006: Parameter 'inv' implicitly has an 'any' type.
+src/app/(app)/payments/page.tsx(37,38): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/app/(app)/payments/page.tsx(38,36): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/app/(app)/payments/page.tsx(39,44): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/app/(app)/payments/page.tsx(39,47): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/app/(app)/payments/page.tsx(40,42): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/app/(app)/payments/page.tsx(40,45): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/app/(app)/payments/page.tsx(126,30): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(10,42): error TS2307: Cannot find module 'date-fns' or its corresponding type declarations.
+src/app/(app)/recovery/page.tsx(42,30): error TS7006: Parameter 'inv' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(48,32): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(49,32): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(51,38): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(51,41): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(52,38): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(52,41): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(56,44): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(56,73): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(56,76): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(115,24): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(115,27): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(116,25): error TS7031: Binding element 'inv' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(116,30): error TS7031: Binding element 'daysOverdue' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(116,43): error TS7031: Binding element 'aging' implicitly has an 'any' type.
+src/app/(app)/recovery/page.tsx(116,50): error TS7031: Binding element 'status' implicitly has an 'any' type.
+src/app/api/cron/reminders/route.ts(4,42): error TS2307: Cannot find module 'date-fns' or its corresponding type declarations.
+src/app/api/v1/invoices/[id]/pdf/route.ts(59,31): error TS7006: Parameter 'it' implicitly has an 'any' type.
+src/app/api/v1/invoices/[id]/pdf/route.ts(68,27): error TS2345: Argument of type 'Uint8Array<ArrayBufferLike>' is not assignable to parameter of type 'BodyInit | null | undefined'.
+  Type 'Uint8Array<ArrayBufferLike>' is missing the following properties from type 'URLSearchParams': size, append, delete, get, and 2 more.
+src/app/api/v1/payments/export/route.ts(49,30): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/components/charts/CashflowDonut.tsx(4,58): error TS2307: Cannot find module 'recharts' or its corresponding type declarations.
+src/components/charts/InflowOutflowBars.tsx(4,75): error TS2307: Cannot find module 'recharts' or its corresponding type declarations.
+src/components/charts/RevenueLine.tsx(4,77): error TS2307: Cannot find module 'recharts' or its corresponding type declarations.
+src/components/charts/RevenueVsExpenses.tsx(12,8): error TS2307: Cannot find module 'recharts' or its corresponding type declarations.
+src/lib/auth.ts(15,3): error TS2322: Type 'import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/prisma-adapter/node_modules/@auth/core/adapters").Adapter' is not assignable to type 'import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/core/adapters").Adapter'.
+  Types of property 'getAuthenticator' are incompatible.
+    Type '((credentialID: string) => import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/prisma-adapter/node_modules/@auth/core/types").Awaitable<import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/prisma-adapter/node_modules/@auth/core/adapters").AdapterAuthenticator | null>) | u...' is not assignable to type '((credentialID: string) => import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/core/types").Awaitable<import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/core/adapters").AdapterAuthenticator | null>) | undefined'.
+      Type '(credentialID: string) => import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/prisma-adapter/node_modules/@auth/core/types").Awaitable<import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/prisma-adapter/node_modules/@auth/core/adapters").AdapterAuthenticator | null>' is not assignable to type '(credentialID: string) => import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/core/types").Awaitable<import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/core/adapters").AdapterAuthenticator | null>'.
+        Type 'import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/prisma-adapter/node_modules/@auth/core/types").Awaitable<import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/prisma-adapter/node_modules/@auth/core/adapters").AdapterAuthenticator | null>' is not assignable to type 'import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/core/types").Awaitable<import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/core/adapters").AdapterAuthenticator | null>'.
+          Type 'AdapterAuthenticator' is not assignable to type 'Awaitable<AdapterAuthenticator | null>'.
+            Type 'import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/prisma-adapter/node_modules/@auth/core/adapters").AdapterAuthenticator' is not assignable to type 'import("C:/Users/sugantharajan/OneDrive/Desktop/billing/node_modules/@auth/core/adapters").AdapterAuthenticator'.
+              Types of property 'transports' are incompatible.
+                Type 'string | null | undefined' is not assignable to type 'string | undefined'.
+                  Type 'null' is not assignable to type 'string | undefined'.
+src/lib/rbac.ts(1,15): error TS2305: Module '"@prisma/client"' has no exported member 'Role'.
+src/lib/reminders.ts(1,42): error TS2307: Cannot find module 'date-fns' or its corresponding type declarations.

@@ -1,0 +1,242 @@
+Prisma schema loaded from prisma\schema.prisma
+
+Error: Prisma schema validation - (validate wasm)
+Error code: P1012
+[1;91merror[0m: [1mError validating: This line is invalid. It does not start with any known Prisma schema keyword.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:1[0m
+[1;94m   | [0m
+[1;94m   | [0m
+[1;94m 1 | [0m[1;91m﻿generator client {[0m
+[1;94m 2 | [0mprovider = "prisma-client-js"
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is invalid. It does not start with any known Prisma schema keyword.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:2[0m
+[1;94m   | [0m
+[1;94m 1 | [0m﻿generator client {
+[1;94m 2 | [0m[1;91mprovider = "prisma-client-js"[0m
+[1;94m 3 | [0m}
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is invalid. It does not start with any known Prisma schema keyword.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:3[0m
+[1;94m   | [0m
+[1;94m 2 | [0mprovider = "prisma-client-js"
+[1;94m 3 | [0m[1;91m}[0m
+[1;94m 4 | [0m
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:11[0m
+[1;94m   | [0m
+[1;94m10 | [0menum Role {
+[1;94m11 | [0m  [1;91menum InvoiceStatus { DRAFT PENDING PAID OVERDUE VOID }[0m
+[1;94m12 | [0m  enum PaymentStatus { PENDING SUCCEEDED FAILED REFUNDED }
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:12[0m
+[1;94m   | [0m
+[1;94m11 | [0m  enum InvoiceStatus { DRAFT PENDING PAID OVERDUE VOID }
+[1;94m12 | [0m  [1;91menum PaymentStatus { PENDING SUCCEEDED FAILED REFUNDED }[0m
+[1;94m13 | [0m  enum PaymentProvider { STRIPE RAZORPAY MANUAL }
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:13[0m
+[1;94m   | [0m
+[1;94m12 | [0m  enum PaymentStatus { PENDING SUCCEEDED FAILED REFUNDED }
+[1;94m13 | [0m  [1;91menum PaymentProvider { STRIPE RAZORPAY MANUAL }[0m
+[1;94m14 | [0m  enum ExpenseStatus { PAID PENDING OVERDUE }
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:14[0m
+[1;94m   | [0m
+[1;94m13 | [0m  enum PaymentProvider { STRIPE RAZORPAY MANUAL }
+[1;94m14 | [0m  [1;91menum ExpenseStatus { PAID PENDING OVERDUE }[0m
+[1;94m15 | [0m
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:16[0m
+[1;94m   | [0m
+[1;94m15 | [0m
+[1;94m16 | [0m  [1;91mmodel User {[0m
+[1;94m17 | [0m  id            String   @id @default(cuid())
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:17[0m
+[1;94m   | [0m
+[1;94m16 | [0m  model User {
+[1;94m17 | [0m  [1;91mid            String   @id @default(cuid())[0m
+[1;94m18 | [0m  name          String?
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:18[0m
+[1;94m   | [0m
+[1;94m17 | [0m  id            String   @id @default(cuid())
+[1;94m18 | [0m  [1;91mname          String?[0m
+[1;94m19 | [0m  email         String   @unique
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:19[0m
+[1;94m   | [0m
+[1;94m18 | [0m  name          String?
+[1;94m19 | [0m  [1;91memail         String   @unique[0m
+[1;94m20 | [0m  emailVerified DateTime?
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:20[0m
+[1;94m   | [0m
+[1;94m19 | [0m  email         String   @unique
+[1;94m20 | [0m  [1;91memailVerified DateTime?[0m
+[1;94m21 | [0m  passwordHash  String?
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:21[0m
+[1;94m   | [0m
+[1;94m20 | [0m  emailVerified DateTime?
+[1;94m21 | [0m  [1;91mpasswordHash  String?[0m
+[1;94m22 | [0m  image         String?
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:22[0m
+[1;94m   | [0m
+[1;94m21 | [0m  passwordHash  String?
+[1;94m22 | [0m  [1;91mimage         String?[0m
+[1;94m23 | [0m  role          Role     @default(OWNER)
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:23[0m
+[1;94m   | [0m
+[1;94m22 | [0m  image         String?
+[1;94m23 | [0m  [1;91mrole          Role     @default(OWNER)[0m
+[1;94m24 | [0m  createdAt     DateTime @default(now())
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:24[0m
+[1;94m   | [0m
+[1;94m23 | [0m  role          Role     @default(OWNER)
+[1;94m24 | [0m  [1;91mcreatedAt     DateTime @default(now())[0m
+[1;94m25 | [0m  updatedAt     DateTime @updatedAt
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:25[0m
+[1;94m   | [0m
+[1;94m24 | [0m  createdAt     DateTime @default(now())
+[1;94m25 | [0m  [1;91mupdatedAt     DateTime @updatedAt[0m
+[1;94m26 | [0m
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:27[0m
+[1;94m   | [0m
+[1;94m26 | [0m
+[1;94m27 | [0m  [1;91mbusinesses    BusinessMember[][0m
+[1;94m28 | [0m  accounts      Account[]
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:28[0m
+[1;94m   | [0m
+[1;94m27 | [0m  businesses    BusinessMember[]
+[1;94m28 | [0m  [1;91maccounts      Account[][0m
+[1;94m29 | [0m  sessions      Session[]
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is not an enum value definition.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:29[0m
+[1;94m   | [0m
+[1;94m28 | [0m  accounts      Account[]
+[1;94m29 | [0m  [1;91msessions      Session[][0m
+[1;94m30 | [0m}
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: This line is invalid. It does not start with any known Prisma schema keyword.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:201[0m
+[1;94m   | [0m
+[1;94m200 | [0m
+[1;94m201 | [0m[1;91m/* NextAuth tables */[0m
+[1;94m202 | [0mmodel Account {
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating: An enum must have at least one value.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:10[0m
+[1;94m   | [0m
+[1;94m 9 | [0m
+[1;94m10 | [0m[1;91menum Role {[0m
+[1;94m11 | [0m  enum InvoiceStatus { DRAFT PENDING PAID OVERDUE VOID }
+[1;94m12 | [0m  enum PaymentStatus { PENDING SUCCEEDED FAILED REFUNDED }
+[1;94m13 | [0m  enum PaymentProvider { STRIPE RAZORPAY MANUAL }
+[1;94m14 | [0m  enum ExpenseStatus { PAID PENDING OVERDUE }
+[1;94m15 | [0m
+[1;94m16 | [0m  model User {
+[1;94m17 | [0m  id            String   @id @default(cuid())
+[1;94m18 | [0m  name          String?
+[1;94m19 | [0m  email         String   @unique
+[1;94m20 | [0m  emailVerified DateTime?
+[1;94m21 | [0m  passwordHash  String?
+[1;94m22 | [0m  image         String?
+[1;94m23 | [0m  role          Role     @default(OWNER)
+[1;94m24 | [0m  createdAt     DateTime @default(now())
+[1;94m25 | [0m  updatedAt     DateTime @updatedAt
+[1;94m26 | [0m
+[1;94m27 | [0m  businesses    BusinessMember[]
+[1;94m28 | [0m  accounts      Account[]
+[1;94m29 | [0m  sessions      Session[]
+[1;94m30 | [0m}
+[1;94m   | [0m
+[1;91merror[0m: [1mType "User" is neither a built-in type, nor refers to another model, composite type, or enum.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:60[0m
+[1;94m   | [0m
+[1;94m59 | [0m  business Business @relation(fields: [businessId], references: [id])
+[1;94m60 | [0m  user     [1;91mUser[0m     @relation(fields: [userId], references: [id])
+[1;94m   | [0m
+[1;91merror[0m: [1mType "InvoiceStatus" is neither a built-in type, nor refers to another model, composite type, or enum.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:83[0m
+[1;94m   | [0m
+[1;94m82 | [0m  number     String
+[1;94m83 | [0m  status     [1;91mInvoiceStatus[0m @default(DRAFT)
+[1;94m   | [0m
+[1;91merror[0m: [1mType "PaymentProvider" is neither a built-in type, nor refers to another model, composite type, or enum.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:127[0m
+[1;94m   | [0m
+[1;94m126 | [0m  invoiceId   String?
+[1;94m127 | [0m  provider    [1;91mPaymentProvider[0m
+[1;94m   | [0m
+[1;91merror[0m: [1mType "PaymentStatus" is neither a built-in type, nor refers to another model, composite type, or enum.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:128[0m
+[1;94m   | [0m
+[1;94m127 | [0m  provider    PaymentProvider
+[1;94m128 | [0m  status      [1;91mPaymentStatus[0m   @default(PENDING)
+[1;94m   | [0m
+[1;91merror[0m: [1mType "ExpenseStatus" is neither a built-in type, nor refers to another model, composite type, or enum.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:148[0m
+[1;94m   | [0m
+[1;94m147 | [0m  currency    String
+[1;94m148 | [0m  status      [1;91mExpenseStatus[0m @default(PAID)
+[1;94m   | [0m
+[1;91merror[0m: [1mType "User" is neither a built-in type, nor refers to another model, composite type, or enum.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:216[0m
+[1;94m   | [0m
+[1;94m215 | [0m
+[1;94m216 | [0m  user [1;91mUser[0m @relation(fields: [userId], references: [id], onDelete: Cascade)
+[1;94m   | [0m
+[1;91merror[0m: [1mType "User" is neither a built-in type, nor refers to another model, composite type, or enum.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:227[0m
+[1;94m   | [0m
+[1;94m226 | [0m
+[1;94m227 | [0m  user [1;91mUser[0m @relation(fields: [userId], references: [id], onDelete: Cascade)
+[1;94m   | [0m
+[1;91merror[0m: [1mError parsing attribute "@default": The defined default value `MEMBER` is not a valid value of the enum specified for the field.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:57[0m
+[1;94m   | [0m
+[1;94m56 | [0m  userId     String
+[1;94m57 | [0m  role       Role   [1;91m@default(MEMBER)[0m
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating model "Invoice": The index definition refers to the relation fields status. Index definitions must reference only scalar fields.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:108[0m
+[1;94m   | [0m
+[1;94m107 | [0m  @@unique([businessId, number])
+[1;94m108 | [0m  [1;91m@@index([businessId, status, dueDate])[0m
+[1;94m   | [0m
+[1;91merror[0m: [1mError validating model "Payment": The index definition refers to the relation fields status. Index definitions must reference only scalar fields.[0m
+  [1;94m-->[0m  [4mprisma\schema.prisma:138[0m
+[1;94m   | [0m
+[1;94m137 | [0m
+[1;94m138 | [0m  [1;91m@@index([businessId, status, createdAt])[0m
+[1;94m   | [0m
+
+Validation Error Count: 32
+[Context: validate]
+
+Prisma CLI Version : 5.22.0

@@ -1,0 +1,1 @@
+src/lib/rbac.ts(1,15): error TS2305: Module '"@prisma/client"' has no exported member 'Role'.
